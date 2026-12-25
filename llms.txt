@@ -1,0 +1,32 @@
+# Morphive (مورفايف)
+
+> Morphive Business Hub is a business solutions company: marketing, tech and operations under one roof. One team sees the whole business and works on it with one plan. Every engagement starts with a free Morph Audit that scores the business out of 100 (Morph Score) and lists where to start. Arabic is the main language of the site; English is at /en.
+
+## Services
+- [Marketing and ads](https://morphivehub.com/en/services/marketing): content and Meta ads measured by how many people reach out
+- [SEO and Google Maps](https://morphivehub.com/en/services/seo)
+- [SEO for Salla stores](https://morphivehub.com/en/services/seo/salla)
+- [SEO for Shopify stores](https://morphivehub.com/en/services/seo/shopify)
+- [SEO for custom-coded websites](https://morphivehub.com/en/services/seo/custom-code)
+- [Photo and video production](https://morphivehub.com/en/services/production)
+- [Websites and software](https://morphivehub.com/en/services/web)
+- [Operations and systems](https://morphivehub.com/en/services/operations)
+- [Business development](https://morphivehub.com/en/services/growth)
+
+## Industries
+- [Clinics and medical centers](https://morphivehub.com/en/industries/medical)
+- [Travel, Hajj and Umrah companies](https://morphivehub.com/en/industries/tourism)
+- [Stores, brands and clothing makers](https://morphivehub.com/en/industries/ecommerce)
+- [All industries](https://morphivehub.com/en/industries)
+
+## Key pages
+- [Free Morph Audit](https://morphivehub.com/en/audit)
+- [Our work](https://morphivehub.com/en/work)
+- [About](https://morphivehub.com/en/about)
+- [Articles](https://morphivehub.com/en/blog)
+- [FAQ](https://morphivehub.com/en/faq)
+- [Arabic home](https://morphivehub.com/)
+
+## Related
+- Tech arm: [Solutions Scouts](https://solutionsscouts.com) builds Morphive's websites and business systems.
+- Founder: [Mostafa Elbanna](https://mostafaelbanna.site)
